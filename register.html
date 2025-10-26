@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="index.html" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="auth-card" id="registerCard">
+      <div class="auth-header">
+        <h1>Create Account</h1>
+        <p>Sign up to get started with your account</p>
+      </div>
+
+      <form class="auth-form">
+        <div class="form-group">
+          <label for="register-name">Full Name</label>
+          <input
+            type="text"
+            id="register-name"
+            name="name"
+            placeholder="John Doe"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="register-email">Email Address</label>
+          <input
+            type="email"
+            id="register-email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="register-password">Password</label>
+          <input
+            type="password"
+            id="register-password"
+            name="password"
+            placeholder="Create a strong password"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="register-confirm-password">Confirm Password</label>
+          <input
+            type="password"
+            id="register-confirm-password"
+            name="confirm-password"
+            placeholder="Confirm your password"
+            required
+          />
+        </div>
+
+        <div class="form-options">
+          <label class="checkbox-wrapper">
+            <input type="checkbox" name="terms" required />
+            <span class="checkbox-label"
+              >I agree to the
+              <a href="#" class="link-text">Terms & Conditions</a></span
+            >
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary">Create Account</button>
+      </form>
+
+      <div class="auth-footer">
+        <p>
+          Already have an account?
+          <a href="#login" class="link-text toggle-form">Sign in</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

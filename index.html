@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="register.html" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="auth-wrapper">
+        <div class="auth-card" id="loginCard">
+          <div class="auth-header">
+            <h1>Welcome Back</h1>
+            <p>Enter your credentials to access your account</p>
+          </div>
+
+          <form class="auth-form">
+            <div class="form-group">
+              <label for="login-email">Email Address</label>
+              <input
+                type="email"
+                id="login-email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input
+                type="password"
+                id="login-password"
+                name="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+
+            <div class="form-options">
+              <label class="checkbox-wrapper">
+                <input type="checkbox" name="remember" />
+                <span class="checkbox-label">Remember me</span>
+              </label>
+              <a href="#" class="link-text">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn-primary">Sign In</button>
+          </form>
+
+          <div class="social-login">
+            <p class="divider"><span>Or continue with</span></p>
+            <div class="social-buttons">
+              <button type="button" class="social-btn google">
+                <img src="./download.png" alt="Google Logo" />
+                Sign in with Google
+              </button>
+              <button type="button" class="social-btn facebook">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Facebook_Logo_%282019%29.png/1024px-Facebook_Logo_%282019%29.png"
+                  alt="Facebook Logo"
+                />
+                Sign in with Facebook
+              </button>
+              <button type="button" class="social-btn github">
+                <img
+                  src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+                  alt="GitHub Logo"
+                />
+                Sign in with GitHub
+              </button>
+            </div>
+          </div>
+
+          <div class="auth-footer">
+            <p>
+              Don't have an account?
+              <a href="register.html" class="link-text toggle-form">Sign up</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
